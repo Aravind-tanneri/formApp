@@ -1,16 +1,40 @@
-# React + Vite
+# Modern React Form 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive form application designed to practice complex state management in React. Features a glassmorphism design style using Tailwind CSS.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+https://github.com/user-attachments/assets/ced89a91-3f89-4d89-9f7d-bac8a94ea14a
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Live Demo
+[View Live Site](https://Aravind-tanneri.github.io/formApp/)
+
+## 🛠️ Tech Stack
+* **Framework:** React (Hooks: useState)
+* **Styling:** Tailwind CSS (Backdrop blur, transparency)
+* **Logic:** Controlled Components, Event Handling
+
+## ✨ Features
+* **Complex State Management:** Handles text inputs, dropdowns, checkboxes, and radio buttons in a single state object.
+* **Glassmorphism UI:** Modern transparent design with backdrop blur effects.
+* **Data Handling:** real-time state updates and form submission logging.
+* **Responsive Layout:** Adapts seamlessly to different screen sizes.
+
+## 📦 Getting Started
+
+1.  **Clone the repository**
+    ```bash
+    git clone (https://github.com/Aravind-tanneri/formApp.git)
+    ```
+
+2.  **Install dependencies**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server**
+    ```bash
+    npm run dev
+    ```
